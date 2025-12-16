@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+ 
+    <!-- informações do site (não aparecem na tela) -->
+  
+
+ 
+    <!-- tudo que aparece no site -->
+
+    
+
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz sobre toxicidade paterna</title>
+<style>
+  body {
+    background-color: #ffd6e8;
+    font-family: Arial, sans-serif;
+    color: #ff79db;
+    margin: 0;
+    padding: 20px;
+  }
+</style>
+
+  <meta name="description" content="Bem-vindos ao teste oficial de toxicidade paterna.">
+  <meta name="description" content="Quiz desenvolvido com base em observações empíricas, convivência diária e comentários não solicitados.">
+
+
+</head>
+
+<body>
+  <header>
+    <h1>Por que Ivandro é tão tóxico?</h1>
+    <h2>Após anos de convivência intensa, estudos conduzidos por uma jovem desenvolvedora indicam níveis elevados de toxicidade paterna</h2>
+    <section> <h2>Introdução <3 </h2> <p>Este quiz foi desenvolvido a partir de uma extensa análise comportamental realizada no ambiente doméstico, onde padrões recorrentes de implicância, certeza absoluta e julgamentos espontâneos foram cuidadosamente observados. O objetivo não é diagnosticar, mas identificar hábitos cotidianos que podem indicar níveis elevados de toxicidade simbólica — aquela que se manifesta em comentários, opiniões firmes demais e na clássica frase “é só brincadeira”. Responda com sinceridade e bom humor: os resultados podem revelar mais do que você imagina.</p>
+   
+
+        <h1> Quiz interativo para descobrir toxicidade parental</h1> <h3>Um quiz para ver se seu pai é tóxico</h3>
+        <h3>⚠️ Aviso importante:</h3>
+    <p>
+      Este quiz não possui validade científica, aprovação de comitê de ética ou qualquer intenção de causar conflitos familiares.
+      Os resultados devem ser interpretados com humor, autocrítica e, preferencialmente, risadas.
+    </p>
+
+    <p><strong>Boa sorte.</strong> E lembre-se: negar os hábitos pode ser, em si, um dos hábitos analisados.</p>
+  </header>
+
+  <h1>1️⃣ Incentivo sem investimento</h1>
+
+  <h2>
+Seu pai frequentemente afirma que você <i>“precisa fazer cursos para ter futuro”</i>,
+mas quando chega a hora de pagar o curso…
+</h2>
+
+
+
+
+<form>
+  <input type="radio" id="p1a" name="pergunta1" value="1">
+  <label for="p1a">Ele paga certinho 💳</label><br>
+
+  <input type="radio" id="p1b" name="pergunta1" value="0">
+  <label for="p1b">Ele diz que “dá pra aprender tudo sozinho”</label>
+</form>
+
+
+<!--pergunta 2-->
+<section>
+ 
+<h1>2️⃣ Vegetarianismo como entretenimento</h1>
+
+<h2>Você é vegetariana e, mesmo assim, seu pai costuma enviar vídeos, fotos ou comentários exaltando carne, churrasco ou derivados, apenas para provocar ou zombar?</h2>
+
+    <form>
+         <input type="radio" id="p2a" name="pergunta2" value="0">
+  <label for="p2a">Sim 😓</label><br>
+
+  <input type="radio" id="p2b" name="pergunta2" value="1">
+  <label for="p2b">Não😊</label>
+    
+
+    </form>
+
+
+</section>
+    
+<h1>4️⃣ Amor seletivo por cachorros</h1>
+
+<h2>Seu pai afirma que <i>“odeia cachorros”</i>, mas demonstra carinho extremo, cuidado e afeto por um cachorro específico — especialmente se for de raça?</h2>
+    <form>
+         <input type="radio" id="p3a" name="pergunta3" value="1">
+  <label for="p3a">Sim, ele é coerente 🐶 </label><br>
+
+  <input type="radio" id="p3b" name="pergunta3" value="0">
+  <label for="p3b">Não, ele é um ET 👽</label>
+    
+
+    </form>
+
+<button onclick="verResultado()">Ver resultado</button>
+
+<p id="resultado"></p>
+
+
+<script>
+function verResultado() {
+
+  let total = 0;
+
+  // Pergunta 1
+  let p1 = document.querySelector('input[name="pergunta1"]:checked');
+  if (p1) total += Number(p1.value);
+
+  // Pergunta 2
+  let p2 = document.querySelector('input[name="pergunta2"]:checked');
+  if (p2) total += Number(p2.value);
+
+  // Pergunta 3
+  let p3 = document.querySelector('input[name="pergunta3"]:checked');
+  if (p3) total += Number(p3.value);
+
+  let textoResultado = "";
+
+  if (total <= 1) {
+    textoResultado = "⚠️ Níveis críticos de toxicidade detectados. Recomenda-se paciência, terapia e memes.";
+  } else if (total == 2) {
+    textoResultado = "🟡 Toxicidade moderada. Há esperança, mas ela vem com comentários passivo-agressivos.";
+  } else {
+    textoResultado = "🟢 Baixa toxicidade. Um espécime raro. Observe com carinho.";
+  }
+
+  document.getElementById("resultado").innerText = textoResultado;
+}
+</script>
+
+
+
+</body>
+
+
+
+</html>
+
